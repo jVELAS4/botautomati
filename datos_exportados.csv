@@ -1,0 +1,13 @@
+Fecha,Tipo,Categoría,Descripción,Monto,Departamento
+2024-01-05,INGRESO,Ventas,Venta Producto A,5000,Ventas
+2024-01-08,EGRESO,Salarios,Pago de nómina,-3500,Recursos Humanos
+2024-01-12,INGRESO,Ventas,Venta Producto B,7500,Ventas
+2024-01-15,EGRESO,Servicios,Servicio de Internet,-1200,Operaciones
+2024-02-03,INGRESO,Ventas,Venta Producto C,6000,Ventas
+2024-02-07,EGRESO,Servicios,Servicio de Telecomunicaciones,-800,Operaciones
+2024-02-10,INGRESO,Consultoría,Consultoría 1,4500,Consultoría
+2024-02-14,EGRESO,Utilitarios,Pago agua y luz,-500,Operaciones
+2024-03-01,INGRESO,Ventas,Venta Producto A,8000,Ventas
+2024-03-05,EGRESO,Impuestos,Pago de impuestos,-2000,Finanzas
+2024-03-08,INGRESO,Consultoría,Consultoría 2,5500,Consultoría
+2024-03-12,EGRESO,Mantenimiento,Mantenimiento de equipos,-1500,Operaciones
